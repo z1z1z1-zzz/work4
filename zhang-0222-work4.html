@@ -10,7 +10,7 @@
 <div class="page">
   <header class="topbar">
     <div class="brand">花语小筑<small>FLOWER &amp; PLANT STORE</small></div>
-    <div class="top-note">鲜花绿植 · 学号末位 2 专属优惠</div>
+    <div class="top-note">鲜花绿植 · 专属优惠</div>
     <a class="cart-link" href="#cart">🛒 购物车 <b id="cartCount">0</b></a>
   </header>
 
@@ -67,7 +67,7 @@
     <h2>本店优惠规则</h2>
     <div class="rules-grid">
       <div><b>金额优惠</b><p>总额不足59元按原价、不收配送费；59元至不足99元加收6元配送费；99元及以上立减10元、不收配送费。</p></div>
-      <div><b>时间优惠（学号末位2）</b><p>09:00–11:00 立减6元；18:00–20:00 立减4元；其余时间无时间优惠。</p></div>
+      <div><b>时间优惠</b><p>09:00–11:00 立减6元；18:00–20:00 立减4元；其余时间无时间优惠。</p></div>
       <div><b>结算说明</b><p>最终应付＝商品总额＋配送费－金额优惠－时间优惠，金额优惠和时间优惠可叠加。</p></div>
     </div>
     <p class="note">本页面仅为课堂模拟，不涉及真实交易或支付。</p>
@@ -115,7 +115,7 @@ function removeFromCart(index) {
   updateCart();
 }
 
-// 根据当前时间判断时间优惠（学号末位2：09:00-11:00减6元，18:00-20:00减4元）
+// 根据当前时间判断时间优惠（09:00-11:00减6元，18:00-20:00减4元）
 function getTimeDiscount() {
   var now = new Date();
   var minutes = now.getHours() * 60 + now.getMinutes();
